@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ja" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHAMOZI | 学生有志による岡山のボランティア団体</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Noto+Sans+JP:wght@300;400;500;700&family=Shippori+Mincho:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'shamoji-bg': '#FFFBF5',
+                        'shamoji-orange': '#E87A2B',
+                        'shamoji-orange-light': '#F2994A',
+                        'shamoji-orange-dark': '#D1661B',
+                        'shamoji-peach': '#FFF1E6',
+                        'shamoji-ink': '#3D2E24',
+                        'shamoji-gray': '#6E5F54',
+                    },
+                    fontFamily: {
+                        cinzel: ['"Cinzel"', 'serif'],
+                        mincho: ['"Shippori Mincho"', 'serif'],
+                        sans: ['"Noto Sans JP"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #FFFBF5;
+            color: #3D2E24;
+            font-family: 'Noto Sans JP', sans-serif;
+            overflow-x: hidden;
+            margin: 0;
+        }
+        .btn-instagram {
+            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-shamoji-orange selection:text-white">
+
+    <header class="fixed top-0 left-0 right-0 z-50 bg-[#FFFBF5]/95 backdrop-blur-md border-b border-shamoji-orange/15">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
+            <a href="#top" class="flex items-center gap-2.5">
+                <div class="w-10 h-10 rounded-full overflow-hidden border-2 border-shamoji-orange/40 bg-white flex items-center justify-center">
+                    <img src="./images/syamozi.jpg" alt="SHAMOZI ロゴ" class="w-full h-full object-cover">
+                </div>
+                <span class="font-cinzel text-xl sm:text-2xl font-bold tracking-widest text-shamoji-ink">SHAMOZI</span>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-shamoji-ink">
+                <a href="#about" class="hover:text-shamoji-orange py-2">しゃもじとは</a>
+                <a href="#gallery" class="hover:text-shamoji-orange py-2">活動写真</a>
+                <a href="#instagram" class="hover:text-shamoji-orange py-2">Instagram</a>
+                <a href="#join" class="bg-gradient-to-r from-shamoji-orange to-shamoji-orange-light text-white px-6 py-2.5 rounded-full shadow-md">加入する</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="top">
+        <section class="min-h-[80vh] flex items-center justify-center pt-24 pb-16 px-4 bg-gradient-to-b from-[#FFFBF5] via-[#FFF4E8] to-[#FFFBF5]">
+            <div class="max-w-3xl mx-auto text-center">
+                <div class="mx-auto w-52 h-52 sm:w-64 sm:h-64 mb-7 rounded-full p-2.5 bg-white shadow-lg ring-4 ring-shamoji-orange/35">
+                    <div class="w-full h-full rounded-full overflow-hidden bg-[#FFF1E6] flex items-center justify-center">
+                        <img src="./images/syamozi.jpg" alt="SHAMOZI ロゴ" class="w-full h-full object-cover">
+                    </div>
+                </div>
+
+                <div class="inline-flex items-center gap-2 px-6 py-2 rounded-full bg-white border border-shamoji-orange/35 text-sm font-medium mb-5">
+                    <span class="w-2.5 h-2.5 rounded-full bg-shamoji-orange"></span>
+                    <span>創立記念日：2023.12.30</span>
+                </div>
+
+                <h1 class="font-cinzel text-5xl sm:text-6xl md:text-7xl font-bold tracking-[0.18em] mb-4">SHAMOZI</h1>
+                <p class="font-mincho text-base sm:text-xl tracking-widest mb-10">学生有志による岡山のボランティア団体</p>
+
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="https://forms.gle/M7aprtP6RsSkRUMZ6" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-8 py-4 rounded-full bg-gradient-to-r from-shamoji-orange to-shamoji-orange-light text-white font-bold shadow-lg">
+                        加入フォームへ
+                    </a>
+                    <a href="#gallery" class="w-full sm:w-auto px-8 py-4 rounded-full bg-white border border-shamoji-orange/30 font-medium">
+                        活動写真を見る
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="py-20 px-4 bg-shamoji-peach/50 border-y border-shamoji-orange/10">
+            <div class="max-w-5xl mx-auto">
+                <div class="text-center mb-12">
+                    <span class="font-cinzel text-shamoji-orange text-sm font-semibold tracking-[0.22em] block mb-2">SINCE 2023.12.30</span>
+                    <h2 class="font-mincho text-3xl sm:text-4xl font-bold mb-4">しゃもじの意味</h2>
+                    <p class="text-sm sm:text-base text-shamoji-gray">4つの想いの頭文字をとって名付けられました。</p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-4xl mx-auto">
+                    <div class="bg-white rounded-3xl p-6 border border-shamoji-orange/15">
+                        <h3 class="font-mincho text-xl font-bold mb-1"><span class="text-shamoji-orange">し</span>：幸せと</h3>
+                        <p class="text-sm text-shamoji-gray">関わるすべての人に、笑顔と小さな幸せを届けます。</p>
+                    </div>
+                    <div class="bg-white rounded-3xl p-6 border border-shamoji-orange/15">
+                        <h3 class="font-mincho text-xl font-bold mb-1"><span class="text-[#D97724]">ゃ</span>：優しさを</h3>
+                        <p class="text-sm text-shamoji-gray">相手の気持ちに寄り添い、温かい心で支え合います。</p>
+                    </div>
+                    <div class="bg-white rounded-3xl p-6 border border-shamoji-orange/15">
+                        <h3 class="font-mincho text-xl font-bold mb-1"><span class="text-[#C85A17]">も</span>：もっと広げる</h3>
+                        <p class="text-sm text-shamoji-gray">岡山から地域全体へ、優しさの輪を大きく広げます。</p>
+                    </div>
+                    <div class="bg-white rounded-3xl p-6 border border-shamoji-orange/15">
+                        <h3 class="font-mincho text-xl font-bold mb-1"><span class="text-shamoji-orange-dark">じ</span>：慈善団体</h3>
+                        <p class="text-sm text-shamoji-gray">学生有志が集まり、地域や社会に貢献する活動を行います。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="py-20 px-4 bg-shamoji-bg">
+            <div class="max-w-5xl mx-auto">
+                <div class="text-center mb-12">
+                    <span class="font-cinzel text-shamoji-orange text-sm font-semibold tracking-[0.2em] block mb-2">Activities</span>
+                    <h2 class="font-mincho text-3xl sm:text-4xl font-bold mb-3">しゃもじの活動写真</h2>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8">
+                    <div class="bg-white rounded-3xl overflow-hidden border border-shamoji-orange/15 shadow-sm">
+                        <div class="aspect-[4/3] w-full overflow-hidden bg-shamoji-peach/40">
+                            <img src="./images/photo-1.jpg" alt="パピママ イベント集合写真" class="w-full h-full object-cover object-top">
+                        </div>
+                        <div class="p-5">
+                            <h3 class="font-mincho text-base sm:text-lg font-bold">パピママ イベント集合写真</h3>
+                            <p class="text-xs sm:text-sm text-shamoji-gray mt-1">オレンジTシャツでの集合写真（芝生エリア）</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-3xl overflow-hidden border border-shamoji-orange/15 shadow-sm">
+                        <div class="aspect-[4/3] w-full overflow-hidden bg-shamoji-peach/40">
+                            <img src="./images/photo-2.webp" alt="パピママ メンバー集合写真" class="w-full h-full object-cover object-top">
+                        </div>
+                        <div class="p-5">
+                            <h3 class="font-mincho text-base sm:text-lg font-bold">パピママ メンバー集合写真</h3>
+                            <p class="text-xs sm:text-sm text-shamoji-gray mt-1">イベント参加メンバーでの記念撮影</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-3xl overflow-hidden border border-shamoji-orange/15 shadow-sm">
+                        <div class="aspect-[4/3] w-full overflow-hidden bg-shamoji-peach/40">
+                            <img src="./images/photo-3.jpg" alt="テント下ブース活動" class="w-full h-full object-cover object-top">
+                        </div>
+                        <div class="p-5">
+                            <h3 class="font-mincho text-base sm:text-lg font-bold">テント下ブース活動</h3>
+                            <p class="text-xs sm:text-sm text-shamoji-gray mt-1">地域イベントブースでの活動風景</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-3xl overflow-hidden border border-shamoji-orange/15 shadow-sm">
+                        <div class="aspect-[4/3] w-full overflow-hidden bg-shamoji-peach/40">
+                            <img src="./images/photo-4.webp" alt="万博・倉敷ストラップ企画" class="w-full h-full object-cover object-top">
+                        </div>
+                        <div class="p-5">
+                            <h3 class="font-mincho text-base sm:text-lg font-bold">万博・倉敷ストラップ企画</h3>
+                            <p class="text-xs sm:text-sm text-shamoji-gray mt-1">made in Kurashiki ストラップ制作PRの集合写真</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="join" class="py-20 px-4 bg-gradient-to-br from-[#E87A2B] to-[#F2994A] text-white text-center">
+            <div class="max-w-3xl mx-auto">
+                <span class="font-cinzel text-white/90 text-sm tracking-[0.22em] block mb-3">Join Us</span>
+                <h2 class="font-mincho text-3xl sm:text-4xl font-bold mb-5">一緒に活動しませんか？</h2>
+                <p class="text-sm sm:text-base mb-8">ボランティアが初めての方も大歓迎！岡山の学生同士で楽しく活動しています。</p>
+                <a href="https://forms.gle/M7aprtP6RsSkRUMZ6" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-shamoji-orange font-bold px-8 py-4 rounded-full shadow-xl">
+                    しゃもじ加入 Googleフォームはこちら
+                </a>
+                <p class="text-xs text-white/90 mt-4 break-all">URL: https://forms.gle/M7aprtP6RsSkRUMZ6</p>
+            </div>
+        </section>
+
+       <section id="instagram" class="py-20 px-4 bg-shamoji-peach/40">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-10">
+                    <span class="font-cinzel text-shamoji-orange text-sm font-semibold tracking-[0.2em] block mb-2">Follow Us</span>
+                    <h2 class="font-mincho text-3xl sm:text-4xl font-bold">Instagram</h2>
+                </div>
+
+                <div class="bg-white rounded-3xl p-8 sm:p-12 shadow-lg border border-shamoji-orange/30 flex flex-col md:flex-row items-center justify-center gap-10">
+                    <div class="w-52 h-52 bg-white rounded-2xl p-3 border-2 border-shamoji-orange/25 flex flex-col items-center justify-center">
+                        <img src="./images/shamozi._.volunteer_qr.webp" alt="SHAMOZI Instagram QRコード" class="w-40 h-40 object-contain">
+                        <span class="text-[10px] font-bold text-shamoji-orange mt-1">@SHAMOZI._.VOLUNTEER</span>
+                    </div>
+
+                    <div class="text-center md:text-left max-w-sm">
+                        <h3 class="text-xl sm:text-2xl font-bold mb-3">@shamozi._.volunteer</h3>
+                        <p class="text-sm text-shamoji-gray mb-6">QRコードまたはボタンから最新の活動情報をチェックしてください。</p>
+                        <a href="https://www.instagram.com/shamozi._.volunteer/" target="_blank" rel="noopener noreferrer" class="btn-instagram inline-flex items-center justify-center text-white font-medium px-8 py-3.5 rounded-full shadow-md">
+                            Instagramを開く
+                        </a>
+                        <p class="text-xs text-shamoji-gray mt-3 break-all">https://www.instagram.com/shamozi._.volunteer/</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-shamoji-ink text-[#FFFBF5] py-10 px-4 text-center">
+        <h3 class="font-cinzel text-2xl font-bold tracking-[0.2em] mb-1">SHAMOZI</h3>
+        <p class="text-xs text-[#FFF1E6]/70">&copy; 2026 SHAMOZI</p>
+    </footer>
+
+</body>
+</html>
